@@ -1,0 +1,16 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: claimguard
+  profiles:
+    active: test
+
+
+# CORS for quick local testing
+app:
+  cors:
+    origins: "*"
+
+PERPLEXITY_API_KEY: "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"
